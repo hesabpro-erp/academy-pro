@@ -1,0 +1,9 @@
+{
+  "name": "academy-pro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Academy Pro - Arabic online courses platform (SSR demo)",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22" }
+}
